@@ -1,0 +1,345 @@
+[
+  {
+    "career_name": "Software Developer",
+    "domain": "Software Engineering",
+    "skill_level": "Beginner to Intermediate",
+    "description": "Designs, develops, tests, and maintains software applications across desktop, web, or enterprise systems.",
+    "required_technical_skills": {
+      "Python": 75,
+      "Java": 70,
+      "Data Structures & Algorithms": 75,
+      "SQL": 60,
+      "Git": 65,
+      "Testing & Debugging": 65
+    },
+    "preferred_soft_skills": {
+      "Problem-solving": 80,
+      "Communication": 70,
+      "Teamwork": 75,
+      "Analytical thinking": 75
+    },
+    "relevant_interests": ["Software Development", "Web Development"],
+    "relevant_degrees": ["Computer Science", "Software Engineering", "Information Technology", "AIML", "Computer Engineering"],
+    "preferred_work_types": ["Development-oriented", "Full-time", "Product Engineering"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Development",
+    "tools_and_technologies": ["Python", "Java", "Git", "VS Code", "Docker", "JUnit/Pytest"],
+    "learning_topics": ["Object-Oriented Programming", "Design Patterns", "Data Structures", "Version Control", "Unit Testing"],
+    "beginner_projects": ["Task Management CLI App", "Personal Expense Tracker with SQLite", "Library Management System"],
+    "career_progression": ["Junior Software Developer", "Software Engineer", "Senior Software Engineer", "Tech Lead", "Software Architect"],
+    "typical_responsibilities": ["Write clean, maintainable code", "Debug and resolve software defects", "Collaborate in code reviews", "Design modular software components"]
+  },
+  {
+    "career_name": "Data Scientist",
+    "domain": "Data Science & AI",
+    "skill_level": "Intermediate to Advanced",
+    "description": "Extracts actionable insights from complex datasets using statistical analysis, machine learning, and data visualization.",
+    "required_technical_skills": {
+      "Python": 80,
+      "Statistics": 80,
+      "Mathematics": 75,
+      "Machine Learning": 75,
+      "SQL": 70,
+      "Data Visualization": 70
+    },
+    "preferred_soft_skills": {
+      "Analytical thinking": 85,
+      "Problem-solving": 80,
+      "Communication": 75
+    },
+    "relevant_interests": ["Data Science", "Artificial Intelligence", "Research"],
+    "relevant_degrees": ["Data Science", "AIML", "Computer Science", "Statistics", "Mathematics"],
+    "preferred_work_types": ["Research-oriented", "Analytics", "Hybrid"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Research",
+    "tools_and_technologies": ["Python", "Pandas", "Scikit-learn", "Jupyter", "Plotly", "SQL"],
+    "learning_topics": ["Exploratory Data Analysis", "Probability & Statistics", "Supervised & Unsupervised Learning", "Feature Engineering", "A/B Testing"],
+    "beginner_projects": ["Customer Churn Prediction", "House Price Regression Analysis", "EDA Dashboard on Public Datasets"],
+    "career_progression": ["Junior Data Scientist", "Data Scientist", "Senior Data Scientist", "Lead Data Scientist", "Chief Data Officer"],
+    "typical_responsibilities": ["Clean and preprocess large datasets", "Build predictive statistical models", "Communicate findings to stakeholders", "Design experiments and A/B tests"]
+  },
+  {
+    "career_name": "Machine Learning Engineer",
+    "domain": "Data Science & AI",
+    "skill_level": "Intermediate to Advanced",
+    "description": "Designs, trains, optimizes, and deploys scalable machine learning models into production environments.",
+    "required_technical_skills": {
+      "Python": 85,
+      "Mathematics": 80,
+      "Statistics": 75,
+      "Machine Learning": 85,
+      "Deep Learning": 70,
+      "MLOps": 65,
+      "Git": 65
+    },
+    "preferred_soft_skills": {
+      "Problem-solving": 85,
+      "Analytical thinking": 85,
+      "Teamwork": 70
+    },
+    "relevant_interests": ["Artificial Intelligence", "Data Science", "Software Development", "Research"],
+    "relevant_degrees": ["AIML", "Artificial Intelligence", "Machine Learning", "Computer Science", "Data Science"],
+    "preferred_work_types": ["Development-oriented", "Research-oriented"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Development",
+    "tools_and_technologies": ["Python", "Scikit-learn", "PyTorch", "TensorFlow", "Docker", "FastAPI"],
+    "learning_topics": ["Linear Algebra & Calculus", "Classical ML Algorithms", "Neural Networks", "Model Evaluation", "Model Deployment & MLOps"],
+    "beginner_projects": ["Spam Email Classifier", "Image Classification with CNN", "Movie Recommendation Engine"],
+    "career_progression": ["Junior ML Engineer", "Machine Learning Engineer", "Senior ML Engineer", "ML Architect", "VP of AI"],
+    "typical_responsibilities": ["Build end-to-end ML pipelines", "Optimize model accuracy and latency", "Deploy models as APIs", "Monitor model drift in production"]
+  },
+  {
+    "career_name": "AI Engineer",
+    "domain": "Data Science & AI",
+    "skill_level": "Intermediate to Advanced",
+    "description": "Builds intelligent systems combining search, reasoning, knowledge representation, and machine learning algorithms.",
+    "required_technical_skills": {
+      "Python": 85,
+      "Machine Learning": 80,
+      "Deep Learning": 75,
+      "Mathematics": 75,
+      "APIs": 70,
+      "Data Structures & Algorithms": 75
+    },
+    "preferred_soft_skills": {
+      "Problem-solving": 85,
+      "Analytical thinking": 85,
+      "Communication": 70
+    },
+    "relevant_interests": ["Artificial Intelligence", "Software Development", "Research"],
+    "relevant_degrees": ["AIML", "Artificial Intelligence", "Computer Science", "Robotics"],
+    "preferred_work_types": ["Development-oriented", "Research-oriented"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Development",
+    "tools_and_technologies": ["Python", "PyTorch", "Scikit-learn", "FastAPI", "Docker", "Git"],
+    "learning_topics": ["Intelligent Agents", "Search & Heuristic Algorithms", "Knowledge Representation", "Deep Learning", "AI System Integration"],
+    "beginner_projects": ["Rule-Based Expert System", "A* Pathfinding Visualizer", "Intelligent Career Recommendation Agent"],
+    "career_progression": ["Junior AI Engineer", "AI Engineer", "Senior AI Engineer", "Principal AI Scientist"],
+    "typical_responsibilities": ["Design intelligent agent architectures", "Integrate AI models into applications", "Evaluate system reasoning and accuracy", "Optimize inference pipelines"]
+  },
+  {
+    "career_name": "Data Analyst",
+    "domain": "Data Science & AI",
+    "skill_level": "Beginner to Intermediate",
+    "description": "Transforms raw data into clear reports, dashboards, and business insights to support data-driven decision-making.",
+    "required_technical_skills": {
+      "SQL": 80,
+      "Python": 65,
+      "Statistics": 70,
+      "Data Visualization": 80,
+      "Excel / Spreadsheets": 75
+    },
+    "preferred_soft_skills": {
+      "Analytical thinking": 80,
+      "Communication": 80,
+      "Problem-solving": 75
+    },
+    "relevant_interests": ["Data Science", "Research"],
+    "relevant_degrees": ["Data Science", "Computer Science", "Statistics", "Business Analytics", "Mathematics"],
+    "preferred_work_types": ["Analytics", "Research-oriented"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Research",
+    "tools_and_technologies": ["SQL", "Pandas", "Plotly", "Power BI", "Tableau", "Excel"],
+    "learning_topics": ["SQL Querying & Joins", "Data Cleaning", "Descriptive Statistics", "Interactive Dashboards", "Business Reporting"],
+    "beginner_projects": ["Sales Performance Dashboard", "COVID-19 Data Exploration", "E-Commerce Funnel Analysis"],
+    "career_progression": ["Junior Data Analyst", "Data Analyst", "Senior Data Analyst", "Analytics Manager"],
+    "typical_responsibilities": ["Write complex SQL queries", "Build interactive BI dashboards", "Identify trends and anomalies", "Present insights to business teams"]
+  },
+  {
+    "career_name": "Backend Developer",
+    "domain": "Software Engineering",
+    "skill_level": "Beginner to Intermediate",
+    "description": "Builds and maintains server-side logic, databases, APIs, and scalable application architectures.",
+    "required_technical_skills": {
+      "Python": 80,
+      "SQL": 75,
+      "APIs": 80,
+      "Database Design": 70,
+      "Git": 60
+    },
+    "preferred_soft_skills": {
+      "Problem-solving": 80,
+      "Analytical thinking": 75,
+      "Teamwork": 75
+    },
+    "relevant_interests": ["Software Development", "Web Development", "Cloud Computing"],
+    "relevant_degrees": ["Computer Science", "Software Engineering", "Information Technology"],
+    "preferred_work_types": ["Development-oriented", "Full-time"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Development",
+    "tools_and_technologies": ["Python", "FastAPI", "Django", "PostgreSQL", "SQLite", "Docker", "Git"],
+    "learning_topics": ["RESTful API Design", "Relational Databases", "Authentication & Security", "Caching & Performance", "Containerization"],
+    "beginner_projects": ["REST API for Bookstore", "URL Shortener Service", "Blog Backend with JWT Auth"],
+    "career_progression": ["Junior Backend Developer", "Backend Engineer", "Senior Backend Engineer", "Systems Architect"],
+    "typical_responsibilities": ["Design and implement REST/GraphQL APIs", "Optimize database queries", "Ensure application security", "Write automated integration tests"]
+  },
+  {
+    "career_name": "Frontend Developer",
+    "domain": "Web & Design",
+    "skill_level": "Beginner to Intermediate",
+    "description": "Creates responsive, accessible, and interactive user interfaces for web applications.",
+    "required_technical_skills": {
+      "HTML & CSS": 85,
+      "JavaScript": 80,
+      "React / Frontend Frameworks": 75,
+      "Git": 60,
+      "APIs": 60
+    },
+    "preferred_soft_skills": {
+      "Communication": 75,
+      "Teamwork": 75,
+      "Problem-solving": 75
+    },
+    "relevant_interests": ["Web Development", "Design", "Software Development"],
+    "relevant_degrees": ["Computer Science", "Information Technology", "Web Design", "Software Engineering"],
+    "preferred_work_types": ["Development-oriented", "Creative"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Development",
+    "tools_and_technologies": ["HTML5", "CSS3", "JavaScript", "React", "TypeScript", "Git"],
+    "learning_topics": ["Responsive Web Design", "Modern JavaScript (ES6+)", "Component Architecture", "State Management", "Web Accessibility"],
+    "beginner_projects": ["Personal Portfolio Website", "Weather Dashboard App", "Interactive Quiz Web App"],
+    "career_progression": ["Junior Frontend Developer", "Frontend Engineer", "Senior Frontend Engineer", "UI Architect"],
+    "typical_responsibilities": ["Build reusable UI components", "Integrate frontend with backend APIs", "Optimize web performance", "Ensure cross-browser compatibility"]
+  },
+  {
+    "career_name": "Cybersecurity Analyst",
+    "domain": "Security & Infrastructure",
+    "skill_level": "Intermediate",
+    "description": "Protects organizational systems, networks, and data from cyber threats through monitoring, auditing, and incident response.",
+    "required_technical_skills": {
+      "Networking": 80,
+      "Cybersecurity Fundamentals": 85,
+      "Linux": 75,
+      "Python": 65,
+      "SQL": 55
+    },
+    "preferred_soft_skills": {
+      "Analytical thinking": 85,
+      "Problem-solving": 85,
+      "Communication": 75
+    },
+    "relevant_interests": ["Cybersecurity", "Cloud Computing"],
+    "relevant_degrees": ["Cybersecurity", "Computer Science", "Information Security", "Information Technology"],
+    "preferred_work_types": ["Security Operations", "Analytics"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Research",
+    "tools_and_technologies": ["Wireshark", "Nmap", "Linux", "Metasploit", "SIEM Tools", "Python"],
+    "learning_topics": ["Network Security", "Vulnerability Assessment", "Cryptography Basics", "Incident Response", "OWASP Top 10"],
+    "beginner_projects": ["Network Packet Analyzer", "Password Strength Auditor", "Basic Port Scanner in Python"],
+    "career_progression": ["SOC Analyst", "Cybersecurity Analyst", "Security Engineer", "Penetration Tester", "CISO"],
+    "typical_responsibilities": ["Monitor network traffic for anomalies", "Conduct vulnerability scans", "Respond to security incidents", "Document security policies"]
+  },
+  {
+    "career_name": "Cloud Engineer",
+    "domain": "Cloud & DevOps",
+    "skill_level": "Intermediate",
+    "description": "Designs, deploys, and manages scalable cloud infrastructure and distributed services.",
+    "required_technical_skills": {
+      "Cloud Platforms": 85,
+      "Linux": 75,
+      "Networking": 75,
+      "Docker & Containers": 75,
+      "Python": 65,
+      "Git": 65
+    },
+    "preferred_soft_skills": {
+      "Problem-solving": 80,
+      "Analytical thinking": 75,
+      "Teamwork": 75
+    },
+    "relevant_interests": ["Cloud Computing", "Software Development", "Cybersecurity"],
+    "relevant_degrees": ["Computer Science", "Cloud Computing", "Information Technology"],
+    "preferred_work_types": ["Infrastructure", "Development-oriented"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Development",
+    "tools_and_technologies": ["AWS", "Azure", "GCP", "Docker", "Terraform", "Linux"],
+    "learning_topics": ["Cloud Architecture", "Virtualization & Containers", "Infrastructure as Code", "Cloud Security", "Serverless Computing"],
+    "beginner_projects": ["Static Website on Cloud Storage", "Containerized Web App Deployment", "Automated Cloud Backup Script"],
+    "career_progression": ["Junior Cloud Engineer", "Cloud Engineer", "Senior Cloud Engineer", "Cloud Solutions Architect"],
+    "typical_responsibilities": ["Provision cloud infrastructure", "Manage IAM and cloud security", "Optimize cloud costs", "Automate deployments"]
+  },
+  {
+    "career_name": "DevOps Engineer",
+    "domain": "Cloud & DevOps",
+    "skill_level": "Intermediate to Advanced",
+    "description": "Bridges development and operations through CI/CD automation, infrastructure as code, and system reliability.",
+    "required_technical_skills": {
+      "Linux": 80,
+      "Docker & Containers": 80,
+      "CI/CD": 80,
+      "Git": 75,
+      "Cloud Platforms": 75,
+      "Python": 65
+    },
+    "preferred_soft_skills": {
+      "Problem-solving": 85,
+      "Communication": 75,
+      "Teamwork": 80
+    },
+    "relevant_interests": ["Cloud Computing", "Software Development"],
+    "relevant_degrees": ["Computer Science", "Information Technology", "Software Engineering"],
+    "preferred_work_types": ["Infrastructure", "Development-oriented"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Development",
+    "tools_and_technologies": ["Docker", "Kubernetes", "GitHub Actions", "Jenkins", "Terraform", "Linux"],
+    "learning_topics": ["CI/CD Pipelines", "Container Orchestration", "Linux Administration", "Monitoring & Logging", "Infrastructure Automation"],
+    "beginner_projects": ["CI/CD Pipeline for Python App", "Dockerized Multi-Service App", "Server Health Monitoring Script"],
+    "career_progression": ["Junior DevOps Engineer", "DevOps Engineer", "Site Reliability Engineer", "Platform Architect"],
+    "typical_responsibilities": ["Maintain CI/CD pipelines", "Automate infrastructure provisioning", "Monitor system uptime", "Improve deployment velocity"]
+  },
+  {
+    "career_name": "Database Administrator",
+    "domain": "Data & Infrastructure",
+    "skill_level": "Intermediate",
+    "description": "Manages, secures, backs up, and optimizes relational and non-relational database systems.",
+    "required_technical_skills": {
+      "SQL": 90,
+      "Database Design": 85,
+      "Linux": 65,
+      "Cybersecurity Fundamentals": 65,
+      "Python": 55
+    },
+    "preferred_soft_skills": {
+      "Analytical thinking": 80,
+      "Problem-solving": 80,
+      "Communication": 70
+    },
+    "relevant_interests": ["Data Science", "Software Development", "Cybersecurity"],
+    "relevant_degrees": ["Computer Science", "Information Technology", "Data Science"],
+    "preferred_work_types": ["Infrastructure", "Analytics"],
+    "collaboration_style": "Individual",
+    "work_orientation": "Development",
+    "tools_and_technologies": ["PostgreSQL", "MySQL", "SQLite", "MongoDB", "Linux"],
+    "learning_topics": ["Normalization & Indexing", "Query Optimization", "Backup & Recovery", "Database Security", "Replication & Sharding"],
+    "beginner_projects": ["Normalized University Database", "SQL Query Performance Benchmark", "Automated Database Backup Tool"],
+    "career_progression": ["Junior DBA", "Database Administrator", "Senior DBA", "Data Architect"],
+    "typical_responsibilities": ["Ensure database availability and integrity", "Tune slow SQL queries", "Manage user access controls", "Plan capacity and backups"]
+  },
+  {
+    "career_name": "UI/UX Designer",
+    "domain": "Web & Design",
+    "skill_level": "Beginner to Intermediate",
+    "description": "Designs intuitive, user-centered digital interfaces and experiences backed by user research and prototyping.",
+    "required_technical_skills": {
+      "UI/UX Design": 85,
+      "Wireframing & Prototyping": 85,
+      "HTML & CSS": 60,
+      "User Research": 75
+    },
+    "preferred_soft_skills": {
+      "Communication": 85,
+      "Problem-solving": 80,
+      "Teamwork": 80
+    },
+    "relevant_interests": ["Design", "Web Development", "Research"],
+    "relevant_degrees": ["Design", "Human-Computer Interaction", "Computer Science", "Multimedia"],
+    "preferred_work_types": ["Creative", "Research-oriented"],
+    "collaboration_style": "Collaborative",
+    "work_orientation": "Research",
+    "tools_and_technologies": ["Figma", "Adobe XD", "Sketch", "HTML5", "CSS3"],
+    "learning_topics": ["Design Thinking", "User Flows & Wireframes", "Visual Hierarchy", "Usability Testing", "Design Systems"],
+    "beginner_projects": ["Mobile Banking App Redesign", "E-Learning Platform Wireframes", "Usability Study Report"],
+    "career_progression": ["Junior UI/UX Designer", "UI/UX Designer", "Senior Product Designer", "Design Lead"],
+    "typical_responsibilities": ["Conduct user interviews and testing", "Create wireframes and interactive prototypes", "Design consistent UI systems", "Collaborate with frontend developers"]
+  }
+]
